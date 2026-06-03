@@ -1,0 +1,12 @@
+My project/Library/
+My project/Temp/
+My project/Obj/
+My project/Logs/
+My project/UserSettings/
+My project/Build/
+My project/Builds/
+
+*.csproj
+*.sln
+*.user
+*.tmp
